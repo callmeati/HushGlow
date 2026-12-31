@@ -1,0 +1,2 @@
+"NSLocationUsageDescription" = "仅用于读取当前 Wi-Fi 名称，判断是否在家。网络名称只保存在这台 Mac 上，不采集位置坐标。";
+"NSLocationWhenInUseUsageDescription" = "仅用于读取当前 Wi-Fi 名称，判断是否在家。网络名称只保存在这台 Mac 上，不采集位置坐标。";

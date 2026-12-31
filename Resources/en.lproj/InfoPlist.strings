@@ -1,0 +1,2 @@
+"NSLocationUsageDescription" = "Used only to read the current Wi-Fi network name to check if you are at home. The network name stays on this Mac and no location coordinates are collected.";
+"NSLocationWhenInUseUsageDescription" = "Used only to read the current Wi-Fi network name to check if you are at home. The network name stays on this Mac and no location coordinates are collected.";

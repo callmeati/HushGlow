@@ -1,0 +1,3 @@
+Subject: Studio product cutout of a midnight HomePod (2nd generation) seen from an elevated three-quarter angle.
+Communication job: Visually depicts HushGlow's diurnal transition on the physical speaker—the left half of the top touch disc glows with soft cyan, lilac, and coral Sound Glow aurora light while the right half rests in calm bedroom darkness.
+Constraints: Single isolated hardware subject, transparent cutout (`hero-speaker-cutout.png`), zero text, zero watermarks, paired with real macOS AppKit `MenuPanel` captures (`01-main-auto-on.png`) in the final composed hero PNG.

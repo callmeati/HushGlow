@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1200px;
+  height: 420px;
+  overflow: hidden;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.canvas {
+  position: relative;
+  width: 1200px;
+  height: 420px;
+  border-radius: 28px;
+  overflow: hidden;
+  background:
+    radial-gradient(460px 300px at 73% 38%, rgba(117, 240, 255, 0.20), rgba(201, 151, 255, 0.12) 48%, rgba(11, 14, 23, 0) 100%),
+    radial-gradient(380px 260px at 88% 76%, rgba(255, 168, 138, 0.13), rgba(11, 14, 23, 0) 100%),
+    linear-gradient(135deg, #0B0E17 0%, #111625 56%, #141C30 100%);
+  border: 1.5px solid rgba(130, 158, 214, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 44px 48px 44px 54px;
+}
+.left {
+  width: 650px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+}
+.eyebrow-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.eyebrow-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(117, 240, 255, 0.10);
+  border: 1px solid rgba(117, 240, 255, 0.28);
+  color: #75F0FF;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+.app-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 16px;
+  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.45));
+}
+h1 {
+  font-size: 62px;
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #F4F6FA;
+}
+.tagline {
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 650;
+  background: linear-gradient(90deg, #F4F6FA 0%, #9BEFFF 48%, #DAB6FF 78%, #FFB79E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+.desc {
+  font-size: 17.5px;
+  line-height: 1.52;
+  color: #A6B6D4;
+  max-width: 615px;
+  margin-bottom: 24px;
+}
+.pills {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(23, 33, 54, 0.88);
+  border: 1px solid rgba(92, 126, 188, 0.34);
+  font-size: 13px;
+  font-weight: 650;
+  color: #E7EEFC;
+  white-space: nowrap;
+}
+.dot-cyan { width: 7px; height: 7px; border-radius: 50%; background: #75F0FF; box-shadow: 0 0 8px #75F0FF; }
+.dot-lilac { width: 7px; height: 7px; border-radius: 50%; background: #C997FF; box-shadow: 0 0 8px #C997FF; }
+.dot-coral { width: 7px; height: 7px; border-radius: 50%; background: #FFA88A; box-shadow: 0 0 8px #FFA88A; }
+.dot-opal { width: 7px; height: 7px; border-radius: 50%; background: #F4F6FA; }
+
+.right {
+  position: relative;
+  width: 452px;
+  height: 356px;
+  z-index: 2;
+}
+.menubar-strip {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(244, 246, 250, 0.93);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  color: #121622;
+  font-size: 13px;
+  font-weight: 650;
+  z-index: 5;
+}
+.mb-icon {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+.mb-sep {
+  width: 1px;
+  height: 12px;
+  background: rgba(18, 22, 34, 0.18);
+}
+.speaker-wrap {
+  position: absolute;
+  left: -6px;
+  bottom: -6px;
+  width: 242px;
+  height: 324px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 2;
+}
+.speaker-halo {
+  position: absolute;
+  top: 12px;
+  left: 26px;
+  width: 190px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(117,240,255,0.34) 0%, rgba(201,151,255,0.22) 50%, rgba(11,14,23,0) 76%);
+  filter: blur(14px);
+  z-index: 1;
+}
+.speaker {
+  position: relative;
+  width: 226px;
+  height: auto;
+  z-index: 2;
+  filter: drop-shadow(0 20px 32px rgba(0, 0, 0, 0.62));
+}
+.diurnal-tag {
+  position: absolute;
+  left: 14px;
+  bottom: 10px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(13, 18, 32, 0.86);
+  border: 1px solid rgba(117, 240, 255, 0.30);
+  color: #CFE0FF;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 4;
+  backdrop-filter: blur(8px);
+}
+.menu-card {
+  position: absolute;
+  right: -12px;
+  top: 42px;
+  width: 278px;
+  height: auto;
+  z-index: 4;
+  filter: drop-shadow(0 22px 38px rgba(4, 7, 15, 0.65));
+}
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="left">
+      <div class="eyebrow-row">
+        <span class="eyebrow-badge">macOS Native Menu Bar Utility · HomePod (2nd Gen)</span>
+      </div>
+      <div class="title-row">
+        <img class="app-icon" src="./HushGlow.svg" alt="HushGlow Icon">
+        <h1>HushGlow</h1>
+      </div>
+      <div class="tagline">Aurora by day. Bedroom dark by night.</div>
+      <p class="desc">Automatic and 1-click control for HomePod’s top Sound Glow LED—synced with Dark Mode, Sleep Focus, overnight schedules, and Home Wi-Fi.</p>
+      <div class="pills">
+        <span class="pill"><span class="dot-cyan"></span>~256 KB Pure AppKit</span>
+<span class="pill"><span class="dot-lilac"></span>0 Polling Timers</span>
+<span class="pill"><span class="dot-coral"></span>5,788 Assertions</span>
+<span class="pill"><span class="dot-opal"></span>100% Offline</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="menubar-strip">
+        <img class="mb-icon" src="./MenuBar-On.svg" alt="Menu Bar On">
+        <span class="mb-sep"></span>
+        <span>Auto · Glow On</span>
+      </div>
+      <div class="speaker-wrap">
+        <div class="speaker-halo"></div>
+        <img class="speaker" src="./hero-speaker-cutout.png" alt="HomePod Sound Glow">
+        <div class="diurnal-tag">Day Glow · Night Hush</div>
+      </div>
+      <img class="menu-card" src="./cutouts/en/01-main-auto-on.png" alt="HushGlow Menu">
+    </div>
+  </div>
+</body>
+</html>

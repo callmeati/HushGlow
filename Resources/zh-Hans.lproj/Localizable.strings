@@ -1,0 +1,108 @@
+/* 状态与提示 */
+"status.not_synced" = "尚未同步";
+"status.glow_on" = "声音光晕已开启";
+"status.glow_off" = "声音光晕已关闭";
+"status.turning_on" = "正在开启声音光晕…";
+"status.turning_off" = "正在关闭声音光晕…";
+"status.reading" = "正在读取声音光晕…";
+"status.deferred_fullscreen" = "已延后 · 退出全屏后同步";
+"status.deferred_idle" = "已延后 · 等待电脑空闲";
+"status.missing_accessibility" = "需要辅助功能权限";
+"status.checking_rules" = "正在检查规则…";
+
+/* 暂停原因 */
+"pause.locked" = "锁屏中，解锁后同步";
+"pause.manual" = "自动控制已暂停";
+"pause.invalid_schedule" = "请设置不同的开关时间";
+"pause.focus_unavailable" = "暂时无法读取睡眠专注";
+"pause.missing_fda" = "需要完全磁盘访问权限";
+"pause.manual_hold" = "手动保持至下次规则变化";
+"pause.away_from_home" = "已离家，暂停自动调整";
+"pause.unknown_network" = "无法确认家庭 Wi-Fi，已暂停";
+
+/* 主菜单 */
+"menu.help.unknown" = "点击读取当前状态，不会切换";
+"menu.help.last_confirmed_auto_on" = "上次确认 · 自动开启";
+"menu.help.last_confirmed_auto_off" = "上次确认 · 自动关闭";
+"menu.help.last_confirmed_manual_on" = "上次确认 · 手动开启";
+"menu.help.last_confirmed_manual_off" = "上次确认 · 手动关闭";
+"menu.grant_accessibility" = "授权辅助功能…";
+"menu.grant_focus" = "授权读取睡眠专注…";
+"menu.retry" = "重试";
+"menu.reset_device" = "恢复自动识别设备";
+"menu.restore_auto" = "恢复自动控制";
+"menu.sync_now" = "立即同步";
+"menu.sync_now.help" = "结束手动保持，立即按规则调整，不受家庭 Wi-Fi 和空闲限制";
+"menu.settings" = "设置";
+"menu.quit" = "退出 HushGlow";
+
+/* 设置菜单 */
+"menu.section.auto_mode" = "自动模式";
+"menu.mode.appearance" = "跟随 Mac 外观";
+"menu.mode.appearance.help" = "浅色时开启，深色时关闭";
+"menu.mode.schedule" = "自定义定时";
+"menu.mode.manual" = "仅手动";
+"menu.defer_fullscreen" = "全屏时不打扰";
+"menu.defer_fullscreen.help" = "退出全屏后按最新规则同步";
+"menu.wait_idle" = "等待电脑空闲";
+"menu.wait_idle.help" = "连续 4 秒没有键鼠操作后才自动调整";
+"menu.keep_manual" = "手动调整后临时保持";
+"menu.keep_manual.help" = "保持到下一次规则变化，也可随时恢复自动控制";
+"menu.home_wifi_only" = "仅在家庭 Wi-Fi 下自动调整";
+"menu.home_wifi_only.help" = "首次开启需允许读取 Wi-Fi 名称，手动操作不受影响";
+"menu.home_network" = "家庭网络";
+"menu.devices" = "控制设备";
+"menu.login.approve" = "允许开机启动…";
+"menu.login.enable" = "开机自动启动";
+"menu.hide_icon" = "隐藏菜单栏图标";
+"menu.hide_icon.help" = "从 Spotlight 或访达重新打开 HushGlow 可显示图标";
+"menu.hide_now" = "立即收起图标";
+"menu.advanced" = "高级设置";
+
+/* 二级菜单 */
+"menu.sleep_priority" = "睡眠专注期间自动关闭";
+"menu.sleep_priority.help" = "覆盖外观与定时，退出睡眠专注后按原规则恢复。仅手动时不生效";
+"menu.device.duplicate_help" = "设备重名，请先在家庭中区分名称";
+"menu.network.saved_format" = "已保存 · %@";
+"menu.network.away" = "当前为其他网络，已暂停自动调整";
+"menu.network.unknown" = "无法识别网络，已暂停自动调整";
+"menu.network.use_current" = "将当前 Wi-Fi 设为家庭网络…";
+"menu.network.clear" = "清除记录并关闭限制";
+"menu.network.reading" = "正在读取 Wi-Fi…";
+"menu.network.grant_location" = "允许读取 Wi-Fi 名称…";
+
+/* 弹窗与登录项 */
+"alert.network.read_failed" = "无法读取网络，请检查 Wi-Fi 和定位权限";
+"alert.network.set_title" = "设置家庭 Wi-Fi";
+"alert.network.replace_title" = "更换家庭 Wi-Fi";
+"alert.network.replace_format" = "「%@」 → 「%@」";
+"alert.network.set_format" = "「%@」";
+"alert.network.info_suffix" = "离开此网络时暂停自动调整，手动操作不受影响。";
+"alert.network.confirm_set" = "设为家庭网络";
+"alert.network.confirm_replace" = "更换";
+"alert.cancel" = "取消";
+"alert.network.changed" = "Wi-Fi 已变化，请重新确认";
+"error.login_item" = "自启设置失败，请检查登录项";
+
+/* 定时编辑器 */
+"schedule.on" = "开启";
+"schedule.off" = "关闭";
+"schedule.apply" = "应用";
+"schedule.cancel" = "取消";
+"schedule.same_time" = "开启与关闭时间不能相同";
+"schedule.daily_format" = "每天 %@ – %@";
+"schedule.daily_overnight_format" = "每天 %@ – 次日 %@";
+
+/* HomePod 控制器错误 */
+"error.mode_changed" = "模式已切换";
+"error.cannot_launch_home" = "无法启动「家庭」App";
+"error.homepod_not_found" = "未找到 HomePod";
+"error.ambiguous_homepod" = "无法确认目标 HomePod";
+"error.target_changed" = "目标已变化";
+"error.cannot_open_panel" = "无法打开 HomePod 控制面板";
+"error.settings_not_found" = "未找到 HomePod 设置按钮";
+"error.front_app_changed" = "前台应用已切换，已停止操作";
+"error.cannot_activate_home" = "无法激活「家庭」";
+"error.glow_switch_not_found" = "未找到「声音光晕」开关";
+"error.glow_unavailable" = "声音光晕暂不可用";
+"error.toggle_failed" = "切换开关未生效";

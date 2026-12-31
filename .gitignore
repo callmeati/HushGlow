@@ -1,0 +1,13 @@
+.build/
+*.app/
+*.zip
+*.dmg
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/

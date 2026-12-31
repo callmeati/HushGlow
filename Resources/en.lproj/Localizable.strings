@@ -1,0 +1,108 @@
+/* Status & Tooltip */
+"status.not_synced" = "Not synced yet";
+"status.glow_on" = "Sound Glow is on";
+"status.glow_off" = "Sound Glow is off";
+"status.turning_on" = "Turning Sound Glow on…";
+"status.turning_off" = "Turning Sound Glow off…";
+"status.reading" = "Reading Sound Glow…";
+"status.deferred_fullscreen" = "Deferred · Waiting to exit full screen";
+"status.deferred_idle" = "Deferred · Waiting for Mac to be idle";
+"status.missing_accessibility" = "Accessibility permission required";
+"status.checking_rules" = "Checking rules…";
+
+/* Pause Reasons */
+"pause.locked" = "Screen locked · Will sync on unlock";
+"pause.manual" = "Automatic control paused";
+"pause.invalid_schedule" = "On and off times must differ";
+"pause.focus_unavailable" = "Unable to read Sleep Focus";
+"pause.missing_fda" = "Full Disk Access required";
+"pause.manual_hold" = "Holding manual state until next rule change";
+"pause.away_from_home" = "Away from home · Auto-adjust paused";
+"pause.unknown_network" = "Home Wi-Fi unconfirmed · Paused";
+
+/* Main Menu */
+"menu.help.unknown" = "Click to read current state without toggling";
+"menu.help.last_confirmed_auto_on" = "Last confirmed · Auto on";
+"menu.help.last_confirmed_auto_off" = "Last confirmed · Auto off";
+"menu.help.last_confirmed_manual_on" = "Last confirmed · Manual on";
+"menu.help.last_confirmed_manual_off" = "Last confirmed · Manual off";
+"menu.grant_accessibility" = "Grant Accessibility…";
+"menu.grant_focus" = "Grant Sleep Focus Access…";
+"menu.retry" = "Retry";
+"menu.reset_device" = "Restore Auto-Detect Device";
+"menu.restore_auto" = "Resume Automatic Control";
+"menu.sync_now" = "Sync Now";
+"menu.sync_now.help" = "End manual hold and sync immediately, bypassing Home Wi-Fi and idle checks";
+"menu.settings" = "Settings";
+"menu.quit" = "Quit HushGlow";
+
+/* Settings Menu */
+"menu.section.auto_mode" = "Automatic Mode";
+"menu.mode.appearance" = "Follow Mac Appearance";
+"menu.mode.appearance.help" = "On in Light mode, off in Dark mode";
+"menu.mode.schedule" = "Custom Schedule";
+"menu.mode.manual" = "Manual Only";
+"menu.defer_fullscreen" = "Pause in Full Screen";
+"menu.defer_fullscreen.help" = "Syncs according to the latest rule after exiting full screen";
+"menu.wait_idle" = "Wait Until Idle";
+"menu.wait_idle.help" = "Waits for 4 seconds without keyboard or mouse input";
+"menu.keep_manual" = "Keep Manual Changes";
+"menu.keep_manual.help" = "Keeps your change until the next rule transition";
+"menu.home_wifi_only" = "Home Wi-Fi Only";
+"menu.home_wifi_only.help" = "Requires Wi-Fi name access on first enable; manual control is unaffected";
+"menu.home_network" = "Home Network";
+"menu.devices" = "Target HomePod";
+"menu.login.approve" = "Allow Launch at Login…";
+"menu.login.enable" = "Launch at Login";
+"menu.hide_icon" = "Hide Menu Bar Icon";
+"menu.hide_icon.help" = "Reopen HushGlow from Spotlight or Finder to show the icon again";
+"menu.hide_now" = "Hide Icon Now";
+"menu.advanced" = "Advanced";
+
+/* Submenus */
+"menu.sleep_priority" = "Turn Off During Sleep Focus";
+"menu.sleep_priority.help" = "Overrides appearance and schedule, then restores when Sleep Focus ends. Inactive in Manual mode";
+"menu.device.duplicate_help" = "Duplicate name — rename in the Home app first";
+"menu.network.saved_format" = "Saved · %@";
+"menu.network.away" = "On another network · Auto-adjust paused";
+"menu.network.unknown" = "Network unrecognized · Auto-adjust paused";
+"menu.network.use_current" = "Use Current Wi-Fi as Home…";
+"menu.network.clear" = "Clear Network & Disable Limit";
+"menu.network.reading" = "Reading Wi-Fi…";
+"menu.network.grant_location" = "Allow Reading Wi-Fi Name…";
+
+/* Alerts & Login */
+"alert.network.read_failed" = "Unable to read Wi-Fi. Check Wi-Fi and Location permissions";
+"alert.network.set_title" = "Set Home Wi-Fi";
+"alert.network.replace_title" = "Replace Home Wi-Fi";
+"alert.network.replace_format" = "“%@” → “%@”";
+"alert.network.set_format" = "“%@”";
+"alert.network.info_suffix" = "Auto-adjust pauses when you leave this network. Manual control is unaffected.";
+"alert.network.confirm_set" = "Set as Home Network";
+"alert.network.confirm_replace" = "Replace";
+"alert.cancel" = "Cancel";
+"alert.network.changed" = "Wi-Fi changed — please confirm again";
+"error.login_item" = "Failed to update Launch at Login. Check Login Items";
+
+/* Schedule Editor */
+"schedule.on" = "Turn On";
+"schedule.off" = "Turn Off";
+"schedule.apply" = "Apply";
+"schedule.cancel" = "Cancel";
+"schedule.same_time" = "On and off times cannot be the same";
+"schedule.daily_format" = "Daily %@ – %@";
+"schedule.daily_overnight_format" = "Daily %@ – next day %@";
+
+/* HomePod Controller Errors */
+"error.mode_changed" = "Mode changed";
+"error.cannot_launch_home" = "Unable to open the Home app";
+"error.homepod_not_found" = "HomePod not found";
+"error.ambiguous_homepod" = "Unable to confirm target HomePod";
+"error.target_changed" = "Target device changed";
+"error.cannot_open_panel" = "Unable to open HomePod controls";
+"error.settings_not_found" = "HomePod Settings button not found";
+"error.front_app_changed" = "Foreground app changed · Cancelled";
+"error.cannot_activate_home" = "Unable to activate the Home app";
+"error.glow_switch_not_found" = "Sound Glow switch not found";
+"error.glow_unavailable" = "Sound Glow is currently unavailable";
+"error.toggle_failed" = "Switch toggle did not take effect";
